@@ -1,0 +1,9 @@
+# libraries used 
+-pandas
+-numpy
+-matplotlib
+-scikit-learn
+-jupyter
+-seaborn
+-keras
+
